@@ -12,6 +12,6 @@ public class TestApi {
 
     @GetMapping(value = "/test")
     public String test() {
-        return "This API is only accessible from users with administrator roles. KKKK";
+        return "Hello World";
     }
 }
