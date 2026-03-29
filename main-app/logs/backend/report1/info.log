@@ -1,0 +1,3 @@
+2026-03-29 10:07:26.050 INFO  [main] t.u.mainapp.MainAppApplicationTests - Starting MainAppApplicationTests using Java 17.0.10 with PID 22100 (started by Precision 7540 in D:\06-05-2025\uyen\main-app)
+2026-03-29 10:07:26.051 INFO  [main] t.u.mainapp.MainAppApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-03-29 10:07:27.973 INFO  [main] t.u.mainapp.MainAppApplicationTests - Started MainAppApplicationTests in 2.518 seconds (process running for 4.087)
